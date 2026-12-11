@@ -112,7 +112,7 @@ if st.button("📖 చదవండి & వినండి (Read & Listen)", typ
           contents = list((prompt,))
 
         response = client.models.generate_content(
-            model="gemini-2.5-flash", contents=contents
+            model="gemini-3.5-flash", contents=contents
         )
         result_text = response.text
 
